@@ -34,7 +34,7 @@ void app_main(void){
 
     if((xAutoReloadTimer != NULL) && (xOneShotTimer != NULL)){
         xTimer1Started = xTimerStart(xAutoReloadTimer, 0);
-        xTimer1Started = xTimerStart(xOneShotTimer, 0);
+        xTimer2Started = xTimerStart(xOneShotTimer, 0);
     }
 
 }
